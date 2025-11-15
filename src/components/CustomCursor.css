@@ -1,0 +1,40 @@
+.custom-cursor {
+  position: fixed;
+  width: 20px;
+  height: 20px;
+  background: #a8e9c1;
+  border-radius: 50%;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  transition: width 0.2s ease, height 0.2s ease;
+  z-index: 9999;
+  box-shadow: 
+    0 0 15px rgba(168, 233, 193, 0.8),
+    0 0 30px rgba(168, 233, 193, 0.6),
+    0 0 45px rgba(168, 233, 193, 0.4),
+    0 0 60px rgba(168, 233, 193, 0.2);
+}
+
+.custom-cursor.hover {
+  width: 30px;
+  height: 30px;
+  box-shadow: 
+    0 0 20px rgba(168, 233, 193, 1),
+    0 0 40px rgba(168, 233, 193, 0.8),
+    0 0 60px rgba(168, 233, 193, 0.6),
+    0 0 80px rgba(168, 233, 193, 0.4);
+}
+
+/* Hide default cursor */
+* {
+  cursor: none !important;
+}
+
+/* Show default cursor on inputs and textareas for better UX */
+input,
+textarea,
+select,
+[contenteditable] {
+  cursor: text !important;
+}
+
